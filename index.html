@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Career Negotiation Support App</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6fb;
+}
+
+header{
+    background:#4a63e7;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#333;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.container{
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+button{
+    background:#4a63e7;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+input, select{
+    padding:8px;
+    margin:5px 0;
+    width:100%;
+}
+
+.chatbox{
+    border:1px solid #ccc;
+    height:120px;
+    padding:10px;
+    overflow-y:auto;
+    background:#fafafa;
+}
+
+footer{
+    text-align:center;
+    padding:10px;
+    background:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Career Negotiation Support Platform</h1>
+<p>Empowering women with confidence and negotiation skills</p>
+</header>
+
+<nav>
+<a href="#assistant">AI Assistant</a>
+<a href="#chat">Help Chat</a>
+<a href="#calculator">Negotiation Calculator</a>
+<a href="#mentor">Mentor</a>
+<a href="#progress">Progress</a>
+<a href="#simulation">Simulation</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="assistant">
+<h2>Personal AI Assistant</h2>
+<p>Ask for career advice and negotiation tips.</p>
+<input type="text" placeholder="Ask a question...">
+<button>Ask AI</button>
+</div>
+
+<div class="card" id="chat">
+<h2>Help Chatbox</h2>
+<div class="chatbox">
+<p>User: How do I negotiate salary?</p>
+<p>Assistant: Research industry salary and highlight your skills.</p>
+</div>
+<input type="text" placeholder="Type your message...">
+<button>Send</button>
+</div>
+
+<div class="card" id="calculator">
+<h2>Negotiation Calculator</h2>
+<label>Job Role</label>
+<input type="text">
+
+<label>Years of Experience</label>
+<input type="number">
+
+<label>Industry</label>
+<select>
+<option>Technology</option>
+<option>Finance</option>
+<option>Healthcare</option>
+<option>Education</option>
+</select>
+
+<button>Calculate Estimated Salary</button>
+</div>
+
+<div class="card" id="mentor">
+<h2>Personal Mentor</h2>
+<p>Connect with experienced professionals.</p>
+<button>Find a Mentor</button>
+</div>
+
+<div class="card" id="progress">
+<h2>Progress Tracking</h2>
+<p>Negotiation Practice Completed: 5 Sessions</p>
+<p>Communication Skill Level: Intermediate</p>
+</div>
+
+<div class="card" id="simulation">
+<h2>AI Recruiter / Manager Simulation</h2>
+<p>Practice real-life salary negotiation before interviews.</p>
+<button>Start Simulation</button>
+</div>
+
+</div>
+
+<footer>
+<p>Career Negotiation Support App</p>
+</footer>
+
+</body>
+</html>
